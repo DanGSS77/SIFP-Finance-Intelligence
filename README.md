@@ -8,19 +8,19 @@
 
 ---
 
-## 🚀 Novidades da Versão 4.0
+##  Novidades da Versão 4.0
 
 O SIFP passou por uma modernização completa de arquitetura e interface:
 
-- **💎 Interface Premium Neon**: Novo tema Dark Mode com *Glassmorphism*, gradientes neon e layout otimizado para alta densidade de informação.
-- **🗄️ Banco Relacional (SQLite)**: Migração de arquivos CSV para um motor relacional robusto, permitindo consultas complexas, tags e integridade de dados.
-- **📄 Parser de PDF Avançado**: Suporte nativo para extratos bancários do **Itaú** e **Nubank (2026)**, com extração inteligente de tabelas e texto.
-- **🇧🇷 Localização Brasileira**: Formatação monetária (`R$ 1.000,00`) e suporte completo a datas e feriados brasileiros.
-- **🧠 Anomalias Inteligentes**: Algoritmo IQR calibrado para ignorar transferências internas e pagamentos de fatura, focando apenas em desvios reais de consumo.
+- ** Interface Premium Neon**: Novo tema Dark Mode com *Glassmorphism*, gradientes neon e layout otimizado para alta densidade de informação.
+- ** Banco Relacional (SQLite)**: Migração de arquivos CSV para um motor relacional robusto, permitindo consultas complexas, tags e integridade de dados.
+- ** Parser de PDF Avançado**: Suporte nativo para extratos bancários do **Itaú** e **Nubank (2026)**, com extração inteligente de tabelas e texto.
+- ** Localização Brasileira**: Formatação monetária (`R$ 1.000,00`) e suporte completo a datas e feriados brasileiros.
+- ** Anomalias Inteligentes**: Algoritmo IQR calibrado para ignorar transferências internas e pagamentos de fatura, focando apenas em desvios reais de consumo.
 
 ---
 
-## 🛠️ Arquitetura
+##  Arquitetura
 
 O sistema opera em um pipeline de 5 estágios totalmente desacoplados:
 
@@ -32,7 +32,7 @@ O sistema opera em um pipeline de 5 estágios totalmente desacoplados:
 
 ---
 
-## 📦 Estrutura de Pastas
+##  Estrutura de Pastas
 
 ```
 Finance/
@@ -61,7 +61,7 @@ Finance/
 
 ---
 
-## 🚦 Como Iniciar
+##  Como Iniciar
 
 1. **Instalação**:
    ```bash
@@ -80,7 +80,7 @@ Finance/
 
 ---
 
-## 🧪 Tecnologias
+##  Tecnologias
 
 - **Frontend**: Streamlit, Plotly, HTML5, CSS3 (Vanilla).
 - **Backend**: Python 3.10+, Pandas, Scikit-Learn.
