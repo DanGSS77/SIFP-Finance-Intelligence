@@ -1,0 +1,201 @@
+fixed_expense_categories:
+  - Moradia
+  - Assinaturas
+  - Seguros
+  - Educação
+  - Tarifas Bancárias
+  - Carro
+
+budget_limits:
+  Alimentação: 2000.0
+  Supermercado: 1500.0
+  Moradia: 3500.0
+  Carro: 800.0
+  Transporte: 300.0
+  Saúde: 600.0
+  Assinaturas: 200.0
+  Lazer: 500.0
+  Educação: 800.0
+
+regex_rules:
+  # Alimentação & Delivery
+  - pattern: 'ifood|rappi|uber\s*eat|james|99food|aiq|zé\s*delivery|ifd\s*sendas'
+    category: Alimentação
+  - pattern: 'restaurante|lanchonete|pizzaria|burger|mcdonald|bob.s|subway|kfc|bk\b'
+    category: Alimentação
+  - pattern: 'padaria|confeitaria|café|bakery|starbucks|cafeteria|panificadora'
+    category: Alimentação
+  - pattern: 'arcos\s*dourados|outback|coco\s*bambu|shimokita|meraki|tasca|gyros'
+    category: Alimentação
+  - pattern: 'una\s*gastronomia|rumba|marmitaria|tis\s*ka|margherita|margh\b'
+    category: Alimentação
+  - pattern: 'sorveteria|cremoso|dalpian|sorve\b|r\s*g\s*cafe|braghett|vianna'
+    category: Alimentação
+  - pattern: 'lanch\b|pizza\b|panif\b|cafel\b'
+    category: Alimentação
+  - pattern: 'bella\s*citta|cazal|demah|tom\s*r\b|tullu'
+    category: Alimentação
+  - pattern: 'pavan\b|pavanipavani'
+    category: Alimentação
+  - pattern: 'alto\s*da\s*f\s*a\s*p'
+    category: Alimentação
+  - pattern: 'rjf\s*ribeirao|joao\s*fiuz'
+    category: Alimentação
+  - pattern: 'pay\s*-?\s*(shimo|resta|villa|ilha|pizza|lanch|sorve|panif|margh|indai|tullu)'
+    category: Alimentação
+  - pattern: 'pay\s*-?\s*(pavan|cazal|rumba|demah|una\s*g|tom\s*r|cafel)'
+    category: Alimentação
+
+  # Supermercado
+  - pattern: 'supermercado|mercado|carrefour|extra\b|pão\s*de\s*açúcar|atacadão|assai|hiper|walmart|sams\s*club|hortifruti|sacolão'
+    category: Supermercado
+  - pattern: 'savegnago|swift\b|oba\s*h|barnabe|luiz\s*tonin|inicial\s*market|lider\b'
+    category: Supermercado
+  - pattern: 'pay\s*-?\s*(saveg|swift|oba\s*h|lider|luizc)'
+    category: Supermercado
+
+  # Carro
+  - pattern: 'grupo\s*santa\s*emilia|grupo\s*santa\s*emília|santa\s*emilia'
+    category: Carro
+  - pattern: 'ipva\b|licenciamento\s*de\s*veículo|licenciamento\s*de\s*veiculo|licenciamento\s*veicul'
+    category: Carro
+  - pattern: 'posto|combustív|shell|ipiranga|br\s*distribuidora|petrobras|ale\b|gasolina|etanol|diesel'
+    category: Carro
+  - pattern: 'pedágio|sem\s*parar|veloe|conectcar|autopass'
+    category: Carro
+  - pattern: 'estacionamento|parking|park\b'
+    category: Carro
+  - pattern: 'auto\s*posto|autop\b|lavador|lava\s*jato|lava\s*car|urentcar'
+    category: Carro
+  - pattern: 'easyjet\s*mobilidade'
+    category: Carro
+
+  # Transporte
+  - pattern: 'uber\b|99\s*pop|cabify|táxi|taxi'
+    category: Transporte
+  - pattern: 'metrô|metro\b|sptrans|bilhete\s*único|ônibus|onibus'
+    category: Transporte
+
+  # Saúde
+  - pattern: 'farmácia|farmacia|drogasil|droga\s*raia|ultrafarma|pague\s*menos|panvel|nisfarma|drogaria|droga\b'
+    category: Saúde
+  - pattern: 'hospital|clínica|clinica|consultório|médico|medico|dentista|laboratório|laboratorio|exame\b|plano\s*de\s*saúde|unimed|amil|sulamerica'
+    category: Saúde
+  - pattern: 'manual\s*saude|wellhub|gympass|smartfit|smart\s*fit|academia'
+    category: Saúde
+
+  # Assinaturas & Streaming
+  - pattern: 'netflix|hbo\s*max|disney\+|amazon\s*prime|paramount|apple\s*tv|globoplay|telecine|mubi'
+    category: Assinaturas
+  - pattern: 'spotify|deezer|apple\s*music|youtube\s*premium|tidal'
+    category: Assinaturas
+  - pattern: 'adobe|microsoft\s*365|office\s*365|google\s*one|dropbox|icloud'
+    category: Assinaturas
+  - pattern: 'antivírus|kaspersky|norton|avast'
+    category: Assinaturas
+  - pattern: 'f1\s*com|f1\.com|fugasolucoes|fuga\s*solucoes|pay\s*fugas'
+    category: Assinaturas
+  - pattern: 'pay\s*alecr'
+    category: Compras
+  - pattern: 'pay\s*r\s*c\s*p'
+    category: Compras
+
+  # Educação
+  - pattern: 'udemy|coursera|alura|hotmart|eduzz|kiwify|rocketseat|origamid'
+    category: Educação
+  - pattern: 'escola|faculdade|universidade|mensalidade\s*escolar|curso\b|matrícula'
+    category: Educação
+  - pattern: 'amazon\s*kindle|livraria|saraiva|cultura\b|estante\s*virtual'
+    category: Educação
+  - pattern: 'aiua\s*educacional'
+    category: Educação
+
+  # Moradia & Utilidades
+  - pattern: 'aluguel|condomínio|condominio|iptu\b|administradora\s*de\s*imóveis'
+    category: Moradia
+  - pattern: 'portofino|portofino\s*resid'
+    category: Moradia
+  - pattern: 'enel\b|cemig\b|copel\b|energisa|luz\b|energia\s*elétrica|eletricidade'
+    category: Moradia
+  - pattern: 'cpfl\b|cpfl\s*paulist'
+    category: Moradia
+  - pattern: 'sabesp\b|cedae\b|sanepar\b|cagece\b|água\b|agua\b|esgoto\b'
+    category: Moradia
+  - pattern: 'claro\b|vivo\b|tim\b|oi\b|nextel|telefone|internet\s*banda|fibra'
+    category: Moradia
+  - pattern: 'municipio\s*de\s*ribeirao|prefeitura|iptu\b'
+    category: Moradia
+  - pattern: 'concal\s*casa|madefer'
+    category: Moradia
+  - pattern: 'multiplan\b|pay\s*multi'
+    category: Moradia
+  - pattern: 'alugu\b|pay\s*alugu'
+    category: Moradia
+
+  # Lazer & Entretenimento
+  - pattern: 'cinema|ingresso|show\b|teatro|museu|parque\b|zoológico|aquário'
+    category: Lazer
+  - pattern: 'sonyplaystatn|playstation|ebn\s*sony|xbox|steam\b|nintendo'
+    category: Lazer
+  - pattern: 'barbeiro|barbearia|barbe\b|stylo\b|cabeleleiro'
+    category: Lazer
+  - pattern: 'pay\s*-?\s*(barbe|stylo)'
+    category: Lazer
+  - pattern: 'amazon\b(?!.*prime)|magazine\s*luiza|americanas|shopee|aliexpress|mercado\s*livre|shein'
+    category: Compras
+  - pattern: 'divai|casadora|utilidades'
+    category: Compras
+  - pattern: 'vendedor\s*local|loja\s*generica'
+    category: Compras
+  - pattern: 'pay\s*-?\s*(centa|zero|verac|cobas|entre|ribei|av\s*pr|mp\s*r|lga|maril|all\s*m|vfa)'
+    category: Compras
+
+  # Finanças & Investimentos
+  - pattern: 'pix\s*transf\s*(titular\s*1|titular\s*2)'
+    category: Investimentos
+  - pattern: 'pix\s*transf\s*36\s*215'
+    category: Carro
+  - pattern: 'ted\b|pix\b|transferência|transferencia|doc\b|pagamento\s*em\s*\d{2}|fatura\s*paga|pag\s*boleto\s*nu\s*pagamento|pix\s*qrs\s*nu\s*pagament'
+    category: Transferência
+  - pattern: 'pag\s*boleto\s*itau|itau\s*unibanc'
+    category: Transferência
+  - pattern: 'pay\s*grupo\b'
+    category: Carro
+  - pattern: 'pay\s*-?\s*droga'
+    category: Saúde
+  - pattern: 'pay\s*s\s*v\s*c|pay\s*paygo'
+    category: Compras
+  - pattern: 'tarifas?|tarifa\s*bancária|manutenção\s*de\s*conta|anuidade\s*cartão'
+    category: Tarifas Bancárias
+  - pattern: 'juros|multa\b|encargo|mora\b|iof\b'
+    category: Encargos
+  - pattern: 'investimento|aplicação|aplicacao|resgate|cdb\b|lci\b|lca\b|fundo\b|ações\b|tesouro'
+    category: Investimentos
+  - pattern: 'cofrinhos|aplic\w*\s*cofrinhos'
+    category: Investimentos
+    tags: Itaú (Cofrinhos)
+  - pattern: 'brp|plural\s*banco|brasil\s*plural'
+    category: Investimentos
+    tags: BRP
+  - pattern: 'rend\s*pago\s*aplic|rendimento\s*aplic|rend\s*pago'
+    category: Investimentos
+  - pattern: 'seguro\b|seguro\s*auto|seguro\s*vida|seguro\s*residencial|porto\s*seguro'
+    category: Seguros
+
+  # Salário & Receitas
+  - pattern: 'salário|salario|pagamento\s*de\s*salário|folha\s*de\s*pagamento'
+    category: Salário
+  - pattern: 'freelance|honorários|honorarios|prestação\s*de\s*serviço|pix\s*transf\s*servico'
+    category: Renda Extra
+  - pattern: 'estorno\b'
+    category: Estorno
+
+  # Pet
+  - pattern: 'pet\s*shop|veterinário|veterinario|ração|racao|banho\s*e\s*tosa|cobasi'
+    category: Pet
+
+  # Viagem
+  - pattern: 'hotel\b|pousada|airbnb|booking|hostel|resort\b'
+    category: Viagem
+  - pattern: 'passagem|latam|gol\b|azul\b|tam\b|avianca|companhia\s*aérea'
+    category: Viagem
